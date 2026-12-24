@@ -1,36 +1,15 @@
 <img src="assets/tux-trio.jpg" width="100%" alt="Three plush Tux penguins, the Linux mascot, sitting side by side on a dark woven outdoor sofa">
 
-# Divij Bhoj
+I'm Divij, an AI undergraduate. I'm interested in what neural networks learn about the natural world. A model can predict a system well without having learned how it works, and a test score usually won't tell you which happened.
 
-**AI undergraduate studying what neural networks learn about the natural world.**
+Some things I've built:
 
-Train a network on data from nature and it can become very good at predicting. I want to know what it picked up along the way: something true about how the world works, or a shortcut that happens to fit the data.
+**[QuarkStream](https://github.com/Divij-Bhoj/QuarkStream)** flags unusual events in a stream of simulated particle collisions. The first version was trained on random noise and flagged 97.6% of ordinary events. Trained on simulated collisions, it flags 0.9%. It still misses most events whose only oddity is how many jets or leptons they contain.
 
-## Questions I keep coming back to
+**[LHC Data Pipeline](https://github.com/Divij-Bhoj/LHC-data-pipeline)** simulates those collisions in C++ and streams them through Kafka to a live dashboard.
 
-- **Representation:** what does a network encode about the system that produced its data, and can we read it back out?
-- **Shortcuts:** when a model predicts well, has it found real structure or a pattern that only holds in its training set?
-- **Trust:** how do we check what a model has learned, or the code an AI writes, instead of taking it on faith?
+**[Rattle Playground](https://github.com/Divij-Bhoj/rattle-playground)** is an unofficial way to try Rattle, Anthropic's language whose compiler rejects code it can't prove correct. Building that compiler takes about seven and a half hours on a free Codespace, so I split the build into stages that can resume. Not affiliated with Anthropic.
 
-## Selected projects
+**[BranchBench](https://github.com/Divij-Bhoj/BranchBench)** measures what a high-level data API costs compared with a hand-written loop. At 500,000 events it was 22% slower, mostly from startup. At 20 million it was 4%.
 
-**[QuarkStream](https://github.com/Divij-Bhoj/QuarkStream)** · Python, scikit-learn, ONNX Runtime, Java<br>
-Real-time anomaly detection on simulated particle collisions, with tests of what the model actually learned. It reliably catches extreme energies and often misses unusual particle counts.
-
-**[LHC Data Pipeline](https://github.com/Divij-Bhoj/LHC-data-pipeline)** · C++, Python, Kafka<br>
-The simulator and streaming system behind QuarkStream's training data, with a live dashboard.
-
-**[Rattle Playground](https://github.com/Divij-Bhoj/rattle-playground)** · Shell, Dev Containers<br>
-Unofficial playground for Anthropic's Rattle, a language that only compiles code it can prove correct. Builds it from source in a free GitHub Codespace. Not affiliated with Anthropic.
-
-Also in scientific computing: [LHC Event Analysis](https://github.com/Divij-Bhoj/LHCEventAnalysis) and [BranchBench](https://github.com/Divij-Bhoj/BranchBench), both in C++.
-
-## Tools
-
-- **Machine learning:** scikit-learn, ONNX Runtime
-- **Languages:** Python, C++, C, Java
-- **Systems:** Kafka, Spring Boot, Docker, Kubernetes, MySQL, SQLite, Linux, Git
-
-## Contact
-
-[divijbhoj@gmail.com](mailto:divijbhoj@gmail.com)
+I mostly write Python, C++ and Java. You can reach me at [divijbhoj@gmail.com](mailto:divijbhoj@gmail.com).
