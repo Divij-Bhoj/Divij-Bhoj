@@ -1,86 +1,43 @@
-<div align="center">
+<img src="assets/tux-trio.jpg" width="100%" alt="Three plush Tux penguins, the Linux mascot, sitting side by side on a dark woven outdoor sofa">
 
-<img src="https://cloudflare1.360gigapixels.com/pano/rubens-cardia/01541400_Van_Gogh_.jpg/equirect_crop_3_1/6.jpg" width="100%" alt="Megastructure Architecture" />
+# Divij Bhoj
 
-<br><br>
+**AI student building real-time machine-learning and data systems for particle physics.**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=ARTIFICIAL+INTELLIGENCE;High-Energy+Physics+Computing;Distributed+Systems" alt="Typing SVG" />
+I work on the path from raw events to a decision: generating and streaming the data, running a model on each event as it arrives, and measuring where the time goes.
 
-<br>
+## Focus
 
-I am an **AI Student** interested in ML/DL, Physics and HEP computing.
-<br>
+- **Real-time inference:** serving exported models inside streaming services with ONNX Runtime
+- **Streaming data systems:** Kafka pipelines, from event generation to live monitoring
+- **High-energy physics computing:** event analysis and I/O benchmarking in C++ with CERN's ROOT framework
+- **Formal verification:** exploring languages in which the compiler checks a proof that the code is correct
 
----
+## Selected projects
 
-###  F E A T U R E D &nbsp;&nbsp; P R O J E C T S 
+**[QuarkStream](https://github.com/Divij-Bhoj/QuarkStream)** · Java, Spring Boot, Kafka, ONNX Runtime<br>
+Anomaly-detection service that reads simulated collision events from Kafka and scores each one with an Isolation Forest exported from scikit-learn to ONNX.
 
-<br>
+**[LHC Data Pipeline](https://github.com/Divij-Bhoj/LHC-data-pipeline)** · C++17, Python, Kafka, Flask<br>
+Simulates proton–proton collisions, streams them through Kafka, applies trigger rules modelled on those at ATLAS and CMS, and plots the results on a live dashboard.
 
-<table bordercolor="#30363d">
-  <tr>
-    <td width="33%" valign="top">
-      <h3 align="center"><a href="https://github.com/Divij-Bhoj/LHC-data-pipeline">LHC Data Pipeline</a></h3>
-      <p align="center">
-        <img src="https://img.shields.io/github/actions/workflow/status/Divij-Bhoj/LHC-data-pipeline/ci.yml?branch=master&label=CI&style=flat-square" />
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/C++17-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
-        <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" />
-      </p>
-      <p>Real-time physics data streaming pipeline simulating CERN's ATLAS/CMS data acquisition infrastructure. Implements high-level trigger logic and live monitoring.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3 align="center"><a href="https://github.com/Divij-Bhoj/QuarkStream">QuarkStream MLOps</a></h3>
-      <p align="center">
-        <img src="https://img.shields.io/github/actions/workflow/status/Divij-Bhoj/QuarkStream/ci.yml?branch=master&label=CI&style=flat-square" />
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
-        <img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white" />
-      </p>
-      <p>Distributed AI service for real-time physics anomaly detection. Uses ONNX Runtime for high-performance inference on streaming telemetry.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3 align="center"><a href="https://github.com/Divij-Bhoj/LHCEventAnalysis">LHC Event Analysis</a></h3>
-      <p align="center">
-        <img src="https://img.shields.io/github/actions/workflow/status/Divij-Bhoj/LHCEventAnalysis/ci.yml?branch=main&label=CI&style=flat-square" />
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/ROOT-000000?style=flat-square&logo=cern&logoColor=white" />
-        <img src="https://img.shields.io/badge/OpenMP-FF9900?style=flat-square&logo=openmp&logoColor=white" />
-      </p>
-      <p>Parallelized C++/ROOT framework for batch physics analysis. Demonstrates multi-threaded event reconstruction and statistical fitting.</p>
-    </td>
-  </tr>
-</table>
+**[LHC Event Analysis](https://github.com/Divij-Bhoj/LHCEventAnalysis)** · C++17, ROOT, OpenMP<br>
+Reconstructs Z boson and top-quark candidates from simulated events, with a benchmark of how the analysis scales across threads.
 
+**[BranchBench](https://github.com/Divij-Bhoj/BranchBench)** · C++, ROOT<br>
+Measures what ROOT's RDataFrame costs compared with a hand-written event loop: about 4% of throughput at 20 million events on a single thread.
 
-<br>
+**[Rattle Playground](https://github.com/Divij-Bhoj/rattle-playground)** · Shell, Dev Containers<br>
+Unofficial playground for building Anthropic's Rattle language from source in a free GitHub Codespace and proving small programs. Not affiliated with Anthropic.
 
-### T E C H N I C A L &nbsp;&nbsp; S K I L L S
+## Tools
 
-<br>
+- **Languages:** Python, C++, C, Java
+- **Machine learning:** scikit-learn, ONNX Runtime
+- **Data and services:** Kafka, Spring Boot, MySQL, SQLite
+- **Infrastructure:** Docker, Kubernetes, Linux, CMake, Git, GitHub Actions
+- **Physics:** ROOT
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,kafka,spring,mysql,docker,kubernetes,linux,cmake,git&theme=dark&perline=6" />
-  <br><br>
-  <!-- Custom CERN ROOT Framework (Not on SkillIcons natively) -->
-  <img src="https://img.shields.io/badge/ROOT_Framework-000000?style=flat-square&logo=cern&logoColor=white" />
-</p>
+## Contact
 
-<br>
-
----
-
-<p align="center">
-    <a href="mailto:divijbhoj@gmail.com" style="text-decoration:none;">
-    <img src="https://img.shields.io/badge/📧_divijbhoj@gmail.com-20232A?style=flat-square&logoColor=white" alt="Email" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/Divij-Bhoj" style="text-decoration:none;">
-    <img src="https://img.shields.io/badge/🐙_GitHub_Profile-20232A?style=flat-square&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
-</div>
+[divijbhoj@gmail.com](mailto:divijbhoj@gmail.com)
