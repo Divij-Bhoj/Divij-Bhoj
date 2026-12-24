@@ -1,15 +1,21 @@
 <img src="assets/tux-trio.jpg" width="100%" alt="Three plush Tux penguins, the Linux mascot, sitting side by side on a dark woven outdoor sofa">
 
-I'm Divij, an AI undergraduate. I'm interested in what neural networks learn about the natural world. A model can predict a system well without having learned how it works, and a test score usually won't tell you which happened.
+# Hi, I'm Divij
 
-Some things I've built:
+I'm an AI undergraduate, and I'm fascinated by what neural networks learn about the natural world. Show one enough weather, proteins or particle collisions and it starts to pick up patterns nobody wrote down for it. Some of those could be things we haven't noticed yet. I want to get good at opening these models up and finding out, and I can't think of a better time to be learning how.
 
-**[QuarkStream](https://github.com/Divij-Bhoj/QuarkStream)** flags unusual events in a stream of simulated particle collisions. The first version was trained on random noise and flagged 97.6% of ordinary events. Trained on simulated collisions, it flags 0.9%. It still misses most events whose only oddity is how many jets or leptons they contain.
+## What I've been building
 
-**[LHC Data Pipeline](https://github.com/Divij-Bhoj/LHC-data-pipeline)** simulates those collisions in C++ and streams them through Kafka to a live dashboard.
+**[QuarkStream](https://github.com/Divij-Bhoj/QuarkStream)** watches a stream of simulated particle collisions and picks out the strange ones, in about 0.02 milliseconds each. My first model had learned from random noise and thought 97.6% of ordinary collisions were strange. The current one is down to 0.9%. The puzzle still open: it misses most events whose only oddity is how many jets or leptons they contain.
 
-**[Rattle Playground](https://github.com/Divij-Bhoj/rattle-playground)** is an unofficial way to try Rattle, Anthropic's language whose compiler rejects code it can't prove correct. Building that compiler takes about seven and a half hours on a free Codespace, so I split the build into stages that can resume. Not affiliated with Anthropic.
+**[LHC Data Pipeline](https://github.com/Divij-Bhoj/LHC-data-pipeline)** is where those collisions come from: a simulated collider in C++ that you can watch running on a live dashboard.
 
-**[BranchBench](https://github.com/Divij-Bhoj/BranchBench)** measures what a high-level data API costs compared with a hand-written loop. At 500,000 events it was 22% slower, mostly from startup. At 20 million it was 4%.
+**[Rattle Playground](https://github.com/Divij-Bhoj/rattle-playground)** lets you try Rattle, Anthropic's language whose compiler won't accept your code until it's proven correct. Swap two branches in the first example and watch it refuse to build. (Unofficial, and not affiliated with Anthropic.)
 
-I mostly write Python, C++ and Java. You can reach me at [divijbhoj@gmail.com](mailto:divijbhoj@gmail.com).
+**[BranchBench](https://github.com/Divij-Bhoj/BranchBench)** asks what you pay for using a convenient data API instead of a hand-written loop. The answer was 22% at 500,000 events but only 4% at 20 million, which is good news if you like readable code.
+
+**[The Pilgrim City](https://github.com/Divij-Bhoj/the-pilgrim-city)** is the one I made for fun: a free Windows game where you walk across a desert planet towards a black tower. You can slide down the dunes.
+
+## Say hello
+
+If you're working on something like this, or just curious about it, I'd love to hear from you: [divijbhoj@gmail.com](mailto:divijbhoj@gmail.com)
