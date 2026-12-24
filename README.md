@@ -1,8 +1,8 @@
 <img src="assets/tux-trio.jpg" width="100%" alt="Three plush Tux penguins, the Linux mascot, sitting side by side on a dark woven outdoor sofa">
 
-# Hi, I'm Divij
+# Divij Bhoj
 
-I'm an AI undergraduate, and I'm fascinated by what neural networks learn about the natural world. Show one enough weather, proteins or particle collisions and it starts to pick up patterns nobody wrote down for it. Some of those could be things we haven't noticed yet. I want to get good at opening these models up and finding out, and I can't think of a better time to be learning how.
+I'm an AI undergraduate interested in what neural networks learn when you train them on the natural world. If a network can predict how a pendulum swings, has it worked out something like energy, or has it just seen a lot of pendulums? With a pendulum we know what to look for. With proteins or weather we often don't, and a trained network might be a good place to start looking.
 
 ## What I've been building
 
