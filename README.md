@@ -2,7 +2,7 @@
 
 # Divij Bhoj
 
-I'm an AI undergraduate interested in what neural networks learn when you train them on the natural world. If a network can predict how a pendulum swings, has it worked out something like energy, or has it just seen a lot of pendulums? With a pendulum we know what to look for. With proteins or weather we often don't, and a trained network might be a good place to start looking.
+I'm an AI undergraduate interested in what neural networks learn when you train them on the natural world. Train one on small pendulum swings and it will predict small swings well. The interesting test is a big swing it has never seen: if it gets that right, it has probably learned some of the physics and not just the examples. I'd like to know how to check that for systems where we don't already know the physics.
 
 ## What I've been building
 
